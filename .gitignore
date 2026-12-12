@@ -20,3 +20,6 @@ Thumbs.db
 
 # Local redesign mockups + preview screenshots (not part of the site)
 mockup/
+
+# Temporary TikTok URL-pull videos: retain locally after ingestion, exclude from publishing
+tt-media/*.mp4
