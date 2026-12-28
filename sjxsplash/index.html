@@ -38,7 +38,8 @@
   </script>
   <script src="tracking.js?v=1" defer></script>
 <style>.purchase{display:flex;align-items:center;gap:10px;border:1px solid #ffffff55;border-radius:12px;padding:12px 14px;color:inherit;text-decoration:none;font:700 16px Arial,sans-serif;margin:8px auto;max-width:370px}.purchase .action{margin-inline-start:auto;font-size:13px}.purchase b{margin-left:6px}</style>
-<script defer src="/assets/js/itunes-store.js"></script>
+
+<script defer src="/assets/js/album-store.js" data-album="B0HFVB8SK7"></script>
 </head>
 <body>
   <div class="atmosphere" aria-hidden="true"></div>
@@ -54,7 +55,7 @@
           <svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><g fill="none" stroke="#1ed760" stroke-linecap="round"><path d="M5.4 8.6c4.3-1.2 9-1 13.1 1.2" stroke-width="1.8"/><path d="M6.1 12c3.6-1 7.8-.7 11.1 1.1" stroke-width="1.6"/><path d="M6.9 15.2c3-.8 6.4-.5 9.1.9" stroke-width="1.4"/></g></svg>
           <span>Listen on Spotify</span><span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <p class="open-options"><a id="spotify-app-link" href="spotify:track:0jdbNqbGIEOWz6gJg6kHml">Open the app</a><span aria-hidden="true">·</span><a id="spotify-web-link" href="https://open.spotify.com/track/0jdbNqbGIEOWz6gJg6kHml">Use web player</a></p><a class="service purchase" id="itunes-buy" style="--brand:#c682ff" href="https://music.apple.com/album/saudade-by-the-sea/6803374304?app=itunes"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ae52d9"/><path fill="white" d="M16 3.5l3.3 8 8.7.7-6.6 5.7 2 8.5-7.4-4.6-7.4 4.6 2-8.5L4 12.2l8.7-.7z"/></svg><span class="brand" dir="ltr">iTunes Store</span><span class="action"><span id="itunes-label">Buy album</span><b aria-hidden="true">↗</b></span></a>
+        <p class="open-options"><a id="spotify-app-link" href="spotify:track:0jdbNqbGIEOWz6gJg6kHml">Open the app</a><span aria-hidden="true">·</span><a id="spotify-web-link" href="https://open.spotify.com/track/0jdbNqbGIEOWz6gJg6kHml">Use web player</a></p><template id="album-store"></template>
       </div>
     </article>
     <footer><span>Music by A Funeral Star</span><a href="https://afuneralstar.com/privacy/">Privacy</a></footer>
