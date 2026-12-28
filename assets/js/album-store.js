@@ -1,3 +1,32 @@
+// Keep merch outside the music service controls, including where no album store is available.
+(() => {
+  const footer = document.querySelector('main footer');
+  if (!footer || document.getElementById('merch-link')) return;
+  const labels = {
+    en:'Shop merch', es:'Ver tienda', pt:'Ver loja', fr:'Boutique', de:'Zum Shop',
+    nl:'Naar de shop', it:'Vai allo shop', sv:'Webbutik', da:'Se webshop',
+    no:'Nettbutikk', fi:'Verkkokauppa', ja:'グッズを見る', ko:'굿즈 보기',
+    zh:'周边商店', 'zh-Hant':'周邊商店', he:'לחנות הלהקה'
+  };
+  const page = location.pathname.split('/').filter(Boolean)[0] || 'splash';
+  const link = document.createElement('a');
+  link.id = 'merch-link';
+  link.href = 'https://afuneralstar-shop.fourthwall.com/?utm_source=afuneralstar&utm_medium=referral&utm_campaign=splash_merch&utm_content=' + encodeURIComponent(page);
+  link.style.cssText = 'display:flex;align-items:center;justify-content:center;gap:7px;width:fit-content;max-width:100%;min-height:44px;margin:0 auto;padding:0 12px;color:#f3ede1;font:600 14px/1.3 system-ui,sans-serif;text-decoration:none';
+  link.innerHTML = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M8 3a4 4 0 0 0 8 0l6 3-2 5-3-1v11H7V10l-3 1-2-5z"/></svg><span></span><small aria-hidden="true">↗</small>';
+  const caption = link.querySelector('span');
+  const render = () => { caption.textContent = labels[document.documentElement.lang] || labels.en; };
+  render();
+  new MutationObserver(render).observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
+  link.addEventListener('click', () => {
+    if (!['afuneralstar.com','www.afuneralstar.com'].includes(location.hostname)) return;
+    const params = {splash_page:page, page_language:document.documentElement.lang};
+    window.gtag?.('event','merch_click',{...params,send_to:'G-888BCT159V',transport_type:'beacon'});
+    window.fbq?.('trackCustom','MerchClick',params);
+  });
+  footer.before(link);
+})();
+
 // Display one album purchase link. A store click is separate from a stream or sale.
 (() => {
   const slot = document.getElementById('album-store');
