@@ -161,6 +161,7 @@
   if (!country) return;
 
   const apple = {
+    "B0HYN2YRV8": "album/make-love-to-your-haters/6854976020?app=itunes",
     "B0GYQ6KNPY": "album/the-land-of-silver-and-sorrow/1895990194?app=itunes",
     "B0HFVB8SK7": "album/saudade-by-the-sea/6803374304?app=itunes",
     "B0H2JNG4Y3": "album/now-we-ignite/6771795997?app=itunes",
@@ -171,6 +172,7 @@
   // Keys are US album ASINs. Other stores use distinct local album ASINs.
   const regional = {
     "DE": {
+      "B0HYN2YRV8": "B0HYNFDJRH",
       "B0HL1B7753": "B0HKZWDBXT",
       "B0HFVB8SK7": "B0HFV8R8VR",
       "B0HT7S94QH": "B0HT81NT5Q",
@@ -183,6 +185,7 @@
       "B0H1FMHSDZ": "B0H1F4CW8V"
     },
     "IT": {
+      "B0HYN2YRV8": "B0HYN85D8S",
       "B0HT7S94QH": "B0HT81FJNX",
       "B0HFVB8SK7": "B0HFV9RNB3",
       "B0H7QG629P": "B0H7QTWC79",
@@ -195,6 +198,7 @@
       "B0HL1B7753": "B0HL15LLZC"
     },
     "ES": {
+      "B0HYN2YRV8": "B0HYNPJGDS",
       "B0HT7S94QH": "B0HT821GZJ",
       "B0HL1B7753": "B0HL18LGH9",
       "B0H7QG629P": "B0H7QGGJ64",
@@ -207,6 +211,7 @@
       "B0H1FMHSDZ": "B0H1F853G8"
     },
     "FR": {
+      "B0HYN2YRV8": "B0HYN5481J",
       "B0H497ZCHN": "B0H496XFBR",
       "B0H7QG629P": "B0H7QNFQS3",
       "B0GYQ6KNPY": "B0GYQ55XRW",
@@ -219,6 +224,7 @@
       "B0HL1B7753": "B0HL16J8YY"
     },
     "GB": {
+      "B0HYN2YRV8": "B0HYN7YHCF",
       "B0H7QG629P": "B0H7QHWJNL",
       "B0H2JNG4Y3": "B0H2JGVFYS",
       "B0GYQ6KNPY": "B0GYQB7PP5",
